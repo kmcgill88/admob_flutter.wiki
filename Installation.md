@@ -40,3 +40,16 @@ and add
 <key>io.flutter.embedded_views_preview</key>
 <true/>
 ```
+
+### Initialize the plugin
+
+First thing to do before attempting to show any ads is to initialize the plugin. You can do this in the earliest starting point of your app, your `main` function:
+
+```dart
+import 'package:admob_flutter/admob_flutter.dart';
+
+void main() {
+  Admob.initialize(getAppId());
+  runApp(MyApp());
+}
+```
