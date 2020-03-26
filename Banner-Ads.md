@@ -13,7 +13,7 @@ AdmobBanner(
 
 The plugin provides all banner sizes supported by Admob, and will wrap the banner with a correctly sized `Container` so you don't worry about your ad displaying incorrectly:
 
-- `AdmobBannerSize.Banner`: 320x50
+- `AdmobBannerSize.BANNER`: 320x50
 - `AdmobBannerSize.LARGE_BANNER`: 320x100
 - `AdmobBannerSize.MEDIUM_RECTANGLE`: 300x250
 - `AdmobBannerSize.FULL_BANNER`: 468x60
