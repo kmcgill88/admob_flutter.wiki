@@ -19,6 +19,7 @@ The plugin provides all banner sizes supported by Admob, and will wrap the banne
 - `AdmobBannerSize.FULL_BANNER`: 468x60
 - `AdmobBannerSize.LEADERBOARD`: 728x90
 - `AdmobBannerSize.SMART_BANNER`: Wrap in a container with a size of your choice
+- `AdmobBannerSize.ADAPTIVE_BANNER`: Adaptive banners are the next generation of responsive ads . https://developers.google.com/admob/android/banner/adaptive
 
 ### Listening to Banner Ads events
 
