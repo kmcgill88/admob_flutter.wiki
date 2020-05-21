@@ -3,12 +3,8 @@
 Add this to your pubspec.yml dependencies:
 
 ```yaml
-admob_flutter: "^0.3.1"
+admob_flutter: "^VERSION"
 ```
-### Supported Platforms
-- `0.3.0` >= iOS
-- `0.2.0` >= AndroidX
-- FlutterSdk >=2.1.0 < 3.0.0
 
 ## Android
 ### Update your AndroidManifest.xml
@@ -17,7 +13,9 @@ Add your AdMob App ID to your app's AndroidManifest.xml file by adding the <meta
 
 You can use this test App ID from Admob for development:
 ```
-ca-app-pub-3940256099942544~3347511713
+Android: ca-app-pub-3940256099942544~3347511713
+iOS: ca-app-pub-3940256099942544~1458002511
+
 ```
 
 ```xml
@@ -49,7 +47,11 @@ First thing to do before attempting to show any ads is to initialize the plugin.
 import 'package:admob_flutter/admob_flutter.dart';
 
 void main() {
-  Admob.initialize(getAppId());
-  runApp(MyApp());
+  WidgetsFlutterBinding.ensureInitialized();
+  // Initialize without device test ids
+  Admob.initialize();
+
+//   Add a list of test ids.
+//   Admob.initialize(testDeviceIds: ['YOUR DEVICE ID']);
 }
 ```
