@@ -4,7 +4,7 @@ Showing Interstitial Ads
 ```dart
 // First, create an interstitial ad
 AdmobInterstitial interstitialAd = AdmobInterstitial(
-  adUnitId: getInterstitialAdUnitId(),
+  adUnitId: AdmobInterstitial.testAdUnitId,
 );
 
 // Interstitials must be loaded before shown.
@@ -35,7 +35,7 @@ You can do something like this (Don't do it!):
 AdmobInterstitial interstitialAd;
 
 interstitialAd = AdmobInterstitial(
-  adUnitId: getInterstitialAdUnitId(),
+  adUnitId: AdmobInterstitial.testAdUnitId,
   listener: (AdmobAdEvent event, Map<String, dynamic> args) {
     if (event == AdmobAdEvent.loaded) interstitialAd.show();
     if (event == AdmobAdEvent.closed) interstitialAd.load();
