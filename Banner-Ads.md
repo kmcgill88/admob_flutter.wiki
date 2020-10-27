@@ -4,7 +4,7 @@ This plugin uses Native Platform Views to show Admob banner ads thus, same as an
 
 ```dart
 AdmobBanner(
-  adUnitId: getBannerAdUnitId(),
+  adUnitId: AdmobBanner.testAdUnitId,
   adSize: AdmobBannerSize.BANNER,
 )
 ```
@@ -27,7 +27,7 @@ You can attach a listener to your ads in order to customize their behavior like 
 
 ```dart
 AdmobBanner(
-  adUnitId: getBannerAdUnitId(),
+  adUnitId: AdmobBanner.testAdUnitId,
   adSize: AdmobBannerSize.BANNER,
   listener: (AdmobAdEvent event, Map<String, dynamic> args) {
     switch (event) {
