@@ -4,7 +4,7 @@ Showing Reward Ads
 ```dart
 // First, create a reward ad
 AdmobReward rewardAd = AdmobReward(
-  adUnitId: getRewardBasedVideoAdUnitId(),
+  adUnitId: AdmobReward.testAdUnitId,
 );
 
 // Reward ads must be loaded before shown.
@@ -27,7 +27,7 @@ Listening to reward ads events works the same as with banners and interstitials,
 
 ```dart
 AdmobReward rewardAd = AdmobReward(
-  adUnitId: getRewardBasedVideoAdUnitId(),
+  adUnitId: AdmobReward.testAdUnitId,
   listener: (AdmobAdEvent event, Map<String, dynamic> args) {
     if (event == AdmobAdEvent.rewarded) {
       print('User was rewarded!');
